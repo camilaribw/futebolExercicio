@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function calculaPontos(vitorias,
+            empates) {
+            return (vitorias * 3) + empates;
+        }
+        function pulaLinha() {
+            document.write("<br>");
+        }
+        function mostra(frase) {
+            document.write(frase);
+            pulaLinha();
+        }
+
+        var vitorias = parseInt(
+            prompt("Quantos jogos o CDC FC venceu?"));
+        var empates = parseInt(
+            prompt("Quantos jogos o CDC FC empatou?"));
+        var pontos = (vitorias * 3) + empates;
+        mostra("O meu time fez: " + pontos + " pontos. ")
+        var derrotas = parseInt (prompt("Quantos jogos o CDC perdeu?"));
+
+
+
+
+        var winRival = parseInt (prompt("Quantos jogos o livros-velhos venceu?"));
+        var empateadiversarios = parseInt (prompt(" Quantos jogos livro velho empatou? "));
+        var loseRival = parseInt (prompt("Quantos jogos o livros-velhos perdeu?"));
+        var ptsrival = (winRival * 3) + empateadiversarios;
+        mostra("O time adversario fez :" + ptsrival + "pontos");
+
+        if(pontos > ptsrival) {
+            mostra("Nosso time esta MELHOR que livros-velhos");
+        }
+        if(pontos < ptsrival) {
+            mostra ("Nosso time esta PIOR que livros-velhos");
+        }
+        if (pontos == ptsrival) {
+            mostra ("Nosso time esta empatado com livros-velhos");
+        }
+        
+
+
+    </script>
+</body>
+
+</html>
